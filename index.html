@@ -8,36 +8,241 @@
 
     <!-- internal style sheet -->
     <style>
-        .color-heading {
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            list-style: 1.5;
+
+            margin: 50px;
+        }
+
+        h1 {
             color: rgb(241, 18, 18);
+            font-size: 48px;
+        }
+
+        h2 {
+            color: rgb(70, 131, 245);
+        }
+
+        pre {
+            background-color: rgb(156, 156, 156);
+            /* border: 3px solid black; */
+            border-left: 3px solid rgb(37, 86, 221);
+            border-radius: 7px;
+
+            padding: 20px 0 0px 0;
+            /* margin-top: 200px; */
+        }
+
+        .sub-color {
+            color: rgb(18, 22, 241);
         }
 
         .color-list {
             color: rgb(70, 131, 245);
         }
+
+        color-boder {
+            color: darkgrey;
+        }
+
+        footer {
+            background-color: #000000;
+            color: #ffffff;
+            padding: 32px;
+            text-align: center;
+        }
     </style>
 </head>
 
+<!-- หัวเรื่องเมนู -->
+
 <body>
-    <h1 class="color-heading">HTML Tutorial By warayut</h1>
+    <h1 id="top">HTML Tutorial By warayut</h1>
     <p> Welcome to the HTML tutorial. Click on the topics below to start learning:</p>
     <h2 class="color-heading">Topics </h2>
 
     <ul class="color-list">
-        <li>Introduction to HTML</li>
-        <li>HTML Document Structure</li>
-        <li>Heading</li>
-        <li>Paragraph</li>
-        <li>Text Formatting</li>
-        <li>Creating Links</li>
-        <li>Lists (Ordered and Unordered)</li>
-        <li>Adding Images</li>
-        <li>Creating Tables</li>
-        <li>HTML Forms</li>
-        <li>Embedding Multimedia (Audio & Video)</li>
-        <li>Semantic HTML</li>
-        <li>woekshop</li>
+        <li><a href="">Introduction to HTML</a></li>
+        <li><a href="#Structure">HTML Document Structure</a></li>
+        <li><a href="#Heading">Heading</a></li>
+        <li><a href="#Paragraph">Paragraph</a></li>
+        <li><a href="#TextFormat">Text Formatting</a></li>
+        <li><a href="#Links">Creating Links</a></li>
+        <li><a href="#Lists">Lists (Ordered and Unordered)</a></li>
+        <li><a href="#Images">Adding Images</a></li>
+        <li><a href="#CreatingTables">Creating Tables</a></li>
+        <li><a href="#Forms">HTML Forms</a></li>
+        <li><a href="#Embedding">Embedding Multimedia (Audio & Video)</a></li>
+        <li><a href="#Semantic">Semantic HTML</a></li>
+        <li><a href="#workshop">workshop</a></li>
     </ul>
+    <hr>
+
+    <!-- เนื้อหาส่วนที่ 1 -->
+    <H2 class="sub-color">Introduction to HTML</H2>
+
+    <!-- <p>- HTML stands for Hyper Text Markup Language </p>    
+            <p>- HTML is the standard markup language for creating Web pages </p>
+            <p>- HTMLdescribes the structure of a Web page</p> 
+            <p>- HTML consists of a series of elements </p>
+            <p>- HTML elements tell the browser how to display the content</p>
+            <p>- HTML elements are represented by tags</p> 
+            <p>- HTML tags label pieces of content such as "heading","paragraph", "table", and so on
+            </p>
+            <p>- Browsers do not display the HTML tags, but use them to render the content of the page</p>
+            <p>- HTML can embed programs written in a scripting language such as JavaScript, which affects the behavior and content of web pages
+            </p> 
+            <p>- HTML is not a programming language, but a markup language</p> -->
+
+    <pre>
+        - HTML stands for Hyper Text Markup Language
+        - HTML is the standard markup language for creating Web pages
+        - HTMLdescribes the structure of a Web page
+        - HTML consists of a series of elements
+        - HTML elements tell the browser how to display the content
+        - HTML elements are represented by tags
+        - HTML tags label pieces of content such as "heading","paragraph", "table", and so on
+        - Browsers do not display the HTML tags, but use them to render the content of the page
+        - HTML can embed programs written in a scripting language such as JavaScript, which affects the behavior and content of web pages
+        - HTML is not a programming language, but a markup language 
+    </pre>
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+    <!-- เนื้อหาส่วนที่ 2 -->
+    <H2 id="Structure">HTML Document Structure</H2>
+    <p>An HTML document has the following basic structure...</p>
+    <pre>
+        &lt;!DOCTYPE html>: ระบุว่าเป็นเอกสาร HTML5
+        &lt;html>: เป็นรากของเอกสาร HTML ทั้งหมด
+        &lt;head>: ส่วนที่ใช้เก็บข้อมูลเมตา เช่น &lt;title> ชื่อหน้าเว็บ
+        &lt;body>: ส่วนที่จะแสดงผลบนหน้าเว็บ
+
+        องค์ประกอบสำคัญของ HTML แท็ก (Tags):
+        - แท็กเริ่มต้น (Opening Tag): เช่น &lt;h1>
+        -แท็กปิด (Closing Tag): เช่น &lt;/h1>
+        แอตทริบิวต์ (Attributes): คุณสมบัติของแท็ก
+        - ใช้เพื่อกำหนดคุณสมบัติเพิ่มเติม เช่น href, src, width, height
+        ตัวอย่าง: &lt;h1>Hello, World!&lt;/h1>
+        &lt;img src="image.jpg" alt="A description of the image">
+    </pre>
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+    <!-- เนื้อหาส่วนที่ 3 -->
+    <H2 id="Heading">Heading</H2>
+    <p>workshop</p>
+    <p class="sub">HTML headings are defined with the &lt;h1> to &lt;h6> tags...</p>
+    <pre>
+        - &lt;h1&gt;: Heading 1 
+        - &lt;h2&gt;: Heading 2 
+        - &lt;h3&gt;: Heading 3 
+        - &lt;h4&gt;: Heading 4 
+        - &lt;h5&gt;: Heading 5
+        - &lt;h6&gt;: Heading 6
+    </pre>
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+    <!-- เนื้อหาส่วนที่ 4 -->
+    <H2></H2>
+    <p></p>
+    <pre>
+    </pre>
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+    <!-- เนื้อหาส่วนที่ 5 -->
+    <H2></H2>
+    <p></p>
+    <pre>
+    </pre>
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+    <!-- เนื้อหาส่วนที่ 6 -->
+    <H2></H2>
+    <p></p>
+    <pre>
+    </pre>
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+    <!-- เนื้อหาส่วนที่ 7 -->
+    <H2></H2>
+    <p></p>
+    <pre>
+    </pre>
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+    <!-- เนื้อหาส่วนที่ 8 -->
+    <H2></H2>
+    <p></p>
+    <pre>
+    </pre>
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+    <!-- เนื้อหาส่วนที่ 9 -->
+    <H2></H2>
+    <p></p>
+    <pre>
+    </pre>
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+    <!-- เนื้อหาส่วนที่ 10 -->
+    <H2></H2>
+    <p></p>
+    <pre>
+    </pre>
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+    <!-- เนื้อหาส่วนที่ 11 -->
+    <H2></H2>
+    <p></p>
+    <pre>
+    </pre>
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+
+    <!-- เนื้อหาส่วนที่ 12 -->
+    <H2></H2>
+    <p></p>
+    <pre>
+    </pre>
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+    <!-- เนื้อหาส่วนที่ 13 -->
+    <H2></H2>
+    <p></p>
+    <pre>
+    </pre>
+    <p><a href="#top">Top</a></p>
+    <hr>
+
+
+    <h2 id="workshop">More my workshop</h2>
+    <ul class="color-list">
+        <li>workshop 1</li>
+        <li>workshop 2</li>
+        <li>workshop 3</li>
+
+    </ul>
+    <p><a href="#top">Top</a></p>
+
+    <footer>
+        <p>&copy; Web Tutorial by warayut </p>
+    </footer>
 
 </body>
 
